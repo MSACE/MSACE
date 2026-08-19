@@ -74,6 +74,7 @@
   <tr>
     <td width="50%" valign="top">
       <h3 align="center"><a href="https://github.com/MSACE/CarVio">🚗 CarVio</a></h3>
+      <p align="center"><a href="https://car-vio.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-car--vio.vercel.app-00C7B7?style=flat-square&logo=vercel&logoColor=white" alt="Live Demo"/></a></p>
       <p align="center">
         <img src="https://img.shields.io/badge/Java_21-ED8B00?style=flat-square&logo=openjdk&logoColor=white"/>
         <img src="https://img.shields.io/badge/Spring_Boot_3.3-6DB33F?style=flat-square&logo=springboot&logoColor=white"/>
