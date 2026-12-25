@@ -10,6 +10,9 @@
   <a href="https://msace.github.io/mayurverse/">
     <img src="https://img.shields.io/badge/ENTER_MAYURVERSE_%E2%86%92-Explore_Interactive_3D_Portfolio-0284C7?style=for-the-badge&logo=vercel&logoColor=white" alt="Enter Mayurverse Portfolio" />
   </a>
+  <a href="mailto:mayurace007@gmail.com">
+    <img src="https://img.shields.io/badge/Open_to_Work-2027_New--Grad_SDE_Roles-059669?style=for-the-badge" alt="Open to 2027 New-Grad SDE Roles" />
+  </a>
 </p>
 
 <!-- SOCIAL & CONTACT PILLS -->
@@ -38,8 +41,10 @@
 
 ```yaml
 name: Mayur Saini
+status: Open to 2027 New-Grad SDE / Backend / Applied AI Roles
 education: B.Tech CSE @ BIT Mesra (Class of 2027 • CGPA 8.00/10)
 experience: Java Developer Intern @ Aurionpro Solutions (Spring Boot, PostgreSQL, JWT/RBAC)
+fundamentals: Data Structures & Algorithms (DSA) • OOP • DBMS • OS • Computer Networks
 focus:
   - High-concurrency backend systems (Java 21, Spring Boot, RabbitMQ, Redis)
   - Real-time Voice AI & WebSockets (FastAPI, Whisper STT, LLM token streaming, Neural TTS)
